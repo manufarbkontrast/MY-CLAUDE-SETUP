@@ -1,9 +1,9 @@
-## Täglicher Sync-Report – 2026-11-28
+## Täglicher Sync-Report – 2026-11-29
 
 ### Repository
-- `git pull origin main` → Already up to date (HEAD: `8cccbd7`)
+- `git pull origin main` → Already up to date (HEAD: `1eb8337`)
 - Keine Merge-Konflikte
-- Letzter Commit: `8cccbd7` (2026-11-27, docs: daily sync report)
+- Letzter Commit: `1eb8337` (2026-11-28, docs: daily sync report)
 
 ### Bestand verifiziert
 - **Skills**: 466 Verzeichnisse, 2715 MD-Dateien
