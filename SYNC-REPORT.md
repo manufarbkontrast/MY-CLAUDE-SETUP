@@ -1,9 +1,9 @@
-## Täglicher Sync-Report – 2026-12-16
+## Täglicher Sync-Report – 2026-12-17
 
 ### Repository
-- `git pull origin main` → Already up to date (HEAD: `e85d8fc`)
+- `git pull origin main` → Already up to date (HEAD: `a3b10b9`)
 - Keine Merge-Konflikte
-- Letzter Commit: `e85d8fc` (2026-12-15, docs: daily sync report)
+- Letzter Commit: `a3b10b9` (2026-12-16, docs: daily sync report)
 
 ### Bestand verifiziert
 - **Skills**: 466 Verzeichnisse
@@ -24,7 +24,7 @@ Keine Fehler festgestellt.
 - `skills/document-skills/` – Compound Skill (4 Sub-Skills), kein SKILL.md auf Top-Level nötig
 - `skills/common/` – Helper-Verzeichnis, kein SKILL.md nötig
 - `skills/learned/` – Erlernte Skills (dynamisch), kein SKILL.md nötig
-- MCP-Server lightpanda, linkedin, dbhub: nicht erreichbar in Cloud-Umgebung (erwartetes Verhalten)
+- MCP-Server lightpanda, dbhub: nicht erreichbar in Cloud-Umgebung (erwartetes Verhalten)
 
 ### Gesamt
 | Kategorie | Anzahl |
