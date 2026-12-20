@@ -1,16 +1,16 @@
-## Täglicher Sync-Report – 2026-12-19
+## Täglicher Sync-Report – 2026-12-20
 
 ### Repository
-- `git pull origin main` → Already up to date (HEAD: `75b2a75`)
+- `git pull origin main` → Already up to date (HEAD: `34d421f`)
 - Keine Merge-Konflikte
-- Letzter Commit: `75b2a75` (2026-12-18, docs: daily sync report)
+- Letzter Commit: `34d421f` (2026-12-19, docs: daily sync report)
 
 ### Bestand verifiziert
 - **Skills**: 466 Verzeichnisse
 - **Agents**: 182 Agent-Definitionen (1 leer: `deployment-engineer.md`)
 - **Commands**: 192 Command-Dateien (2 Verzeichnisse)
 - **Rules**: 9 Regel-Dateien
-- **settings.json**: Valides JSON, 24 Plugins, 9 Hooks konfiguriert
+- **settings.json**: Valides JSON, 2 Hook-Kategorien (9 Hooks), Plugins + Marketplaces konfiguriert
 
 ### Neu verknüpft (0)
 Keine neuen Skills oder Agents seit letztem Sync.
