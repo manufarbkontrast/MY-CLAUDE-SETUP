@@ -1,36 +1,37 @@
-## Täglicher Sync-Report – 2026-12-20
+## Täglicher Sync-Report – 2026-12-21
 
-### Repository
-- `git pull origin main` → Already up to date (HEAD: `34d421f`)
-- Keine Merge-Konflikte
-- Letzter Commit: `34d421f` (2026-12-19, docs: daily sync report)
+### Git Status
+- `git pull origin main`: Bereits aktuell, keine Konflikte
 
-### Bestand verifiziert
-- **Skills**: 466 Verzeichnisse
-- **Agents**: 182 Agent-Definitionen (1 leer: `deployment-engineer.md`)
-- **Commands**: 192 Command-Dateien (2 Verzeichnisse)
-- **Rules**: 9 Regel-Dateien
-- **settings.json**: Valides JSON, 2 Hook-Kategorien (9 Hooks), Plugins + Marketplaces konfiguriert
+### Inventar
 
-### Neu verknüpft (0)
-Keine neuen Skills oder Agents seit letztem Sync.
+| Kategorie | Ordner | Dateien (.md) |
+|-----------|--------|---------------|
+| Skills    | 466    | 2715          |
+| Agents    | –      | 182           |
+| Commands  | 2      | 192           |
+| Rules     | –      | 9             |
 
-### Fehler (0)
-Keine Fehler festgestellt.
+### Dateistatus
+- settings.json: vorhanden
+- registry.json: fehlt (wird lokal via `po --build` generiert)
 
-### Bekannte Hinweise (unverändert)
-- `agents/deployment-engineer.md` – leer (0 Bytes), seit mehreren Wochen bekannt
-- 7 Broken Symlinks in `skills/` zeigen auf `/Users/craftongmbh/paperclip/skills/` (nur lokal relevant): release-changelog, create-agent-adapter, release, paperclip, pr-report, para-memory-files, paperclip-create-agent
-- `skills/document-skills/` – Compound Skill (4 Sub-Skills), kein SKILL.md auf Top-Level nötig
-- `skills/common/` – Helper-Verzeichnis, kein SKILL.md nötig
-- `skills/learned/` – Erlernte Skills (dynamisch), kein SKILL.md nötig
-- MCP-Server lightpanda, dbhub: nicht erreichbar in Cloud-Umgebung (erwartetes Verhalten)
+### Leere / korrupte Dateien (1)
+- `agents/deployment-engineer.md` — 0 Bytes (seit mehreren Tagen bekannt)
+
+### Sync-Status
+- Skills: 466 Ordner, 2715 Markdown-Dateien — OK
+- Agents: 182 Dateien (181 mit Inhalt, 1 leer) — 99.5%
+- Commands: 192 Dateien — OK
+- Rules: 9 Dateien — OK
+
+### Hinweise
+- Keine neuen Dateien seit gestern
+- MCP-Server `lightpanda` und `dbhub` konnten in der Cloud-Umgebung nicht verbunden werden (erwartetes Verhalten — diese laufen nur lokal)
+- Telegram-Benachrichtigung kann aus der Cloud-Umgebung nicht gesendet werden
 
 ### Gesamt
-| Kategorie | Anzahl |
-|-----------|--------|
-| Skills | 466 |
-| Agents | 182 |
-| Commands | 192 |
-| Rules | 9 |
-| Sync-Status | ✅ 100% |
+- **Skills gesamt**: 466
+- **Agents gesamt**: 182 (1 leer)
+- **Commands gesamt**: 192
+- **Sync-Status**: 99.9%
